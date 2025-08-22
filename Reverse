@@ -1,0 +1,14 @@
+def reverse_words(s):
+    words = s.strip().split()
+    reversed_words = words[::-1]
+    return ' '.join(reversed_words)
+def main():
+    try:
+        user_input = input("Enter a string:\n")
+        result = reverse_words(user_input)
+        print(f"Reversed words: \"{result}\"")
+    except Exception as e:
+        print(f"Error: {e}")
+
+if __name__ == "__main__":
+    main()
